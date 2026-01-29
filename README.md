@@ -14,7 +14,3 @@ Automazione intelligente per job search con LLM-powered job scoring e matching.
 - Stack: Python, FastAPI, SQLite, JobSpy, Google Gemini API
 
 [Repository](https://github.com/DaveOps97/SmartJobHunter)
-
----
-
-[GitHub](https://github.com/DaveOps97) • [LinkedIn](https://www.linkedin.com/in/davide-landolfi-065874229)
